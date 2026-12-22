@@ -16,6 +16,9 @@ sites:
       - 200
       - 405
       - 406
+  # Answers 503 when the database can't be reached or the every-minute job stops, so orders, payouts and messages stall.
+  - name: Orders, payouts and messages
+    url: https://app.globaldocspecialists.com/api/public?action=system-health
 
 status-website:
   baseUrl: /gds-status
